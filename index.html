@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة عائد شهادات الادخار في مصر 2026</title><meta name="description" content="احسب عائد شهادات البنك الأهلي المصري الشهري والسنوي على أي مبلغ.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="index.html">حاسبة الشهادات</a><nav><a href="index.html">حاسبة العائد</a><a href="about.html">عن الموقع</a><a href="privacy.html">الخصوصية</a><a href="contact.html">تواصل</a></nav></header>
+<main><h1>حاسبة عائد شهادات الادخار في مصر</h1>
+<p>اعرف كام هتاخد شهريًا وسنويًا وفي نهاية المدة على أي مبلغ تستثمره في شهادة ادخار بالجنيه المصري.</p>
+<div class="card">
+<label>نوع الشهادة (أسعار البنك الأهلي المصري، نوفمبر 2026)</label>
+<select id="pre"><option value="18.75">البلاتينية ثابتة العائد، صرف شهري: 18.75%</option><option value="18.85">البلاتينية ثابتة العائد، صرف ربع سنوي: 18.85%</option><option value="20.5">البلاتينية متغيرة العائد، صرف شهري: 20.5% (يتغير)</option><option value="custom">سعر آخر أدخله بنفسي</option></select>
+<label>سعر العائد السنوي (%)</label><input id="rate" type="number" step="0.01" value="18.75">
+<label>المبلغ (جنيه)</label><input id="amt" type="number" min="0" value="100000">
+<label>مدة الشهادة (سنوات)</label><input id="yrs" type="number" min="1" max="10" value="3">
+<button id="go" type="button">احسب</button>
+<div class="res" id="out"></div></div>
+<div class="ad" data-ad-slot="1"><small>إعلان</small><!-- Adsterra ad code goes here after account approval (slot: 1) --></div>
+<h2>إزاي بنحسب العائد؟</h2>
+<p>في الشهادات ثابتة العائد: العائد السنوي = المبلغ × السعر ÷ 100. العائد الشهري = العائد السنوي ÷ 12، والربع سنوي = العائد السنوي ÷ 4. المبلغ الأصلي بيرجع لك في نهاية المدة ولا بيتأثر بالعائد المصروف.</p>
+<p>مثال: 100,000 جنيه بسعر 18.75% = 18,750 جنيه في السنة، يعني 1,562.5 جنيه في الشهر. على 3 سنوات = 56,250 جنيه عائد.</p>
+<h2>أسعار الشهادات الحالية</h2>
+<table><tr><th>الشهادة</th><th>العائد</th></tr>
+<tr><td>البلاتينية ثابتة، 3 سنوات</td><td>18.75% شهري / 18.85% ربع سنوي (من 8 نوفمبر 2026)</td></tr>
+<tr><td>البلاتينية متدرجة سنوية</td><td>22% ثم 17.5% ثم 13% (سنة أولى، تانية، تالتة)</td></tr>
+<tr><td>البلاتينية متدرجة شهرية</td><td>21% ثم 16.25% ثم 12%</td></tr>
+<tr><td>البلاتينية متغيرة</td><td>20.5% حاليًا، بتتغير مع أسعار الفائدة</td></tr></table>
+<p class="note">آخر مراجعة: 30 نوفمبر 2026. المصدر: <a href="https://www.egypttelegraph.com/article/300375/%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-2026-%D9%83%D9%85-%D9%8A%D8%A8%D9%84%D8%BA">تليجراف مصر، 29 نوفمبر 2026</a>. الأسعار بتتغير، راجع موقع البنك الأهلي أو فرعك قبل الشراء. الاسترداد قبل المدة جائز بعد 6 شهور بخصومات حسب الجدول المعلن.</p>
+<h2>أسئلة شائعة</h2>
+<p><b>هل الشهادات ذات العائد المتدرج أحسن؟</b> بتدفع أكتر في أول سنة وأقل بعدها. قارن المتوسط على كل المدة، مش السنة الأولى بس.</p>
+<p><b>هل العائد عليه ضريبة؟</b> الحاسبة بتعرض العائد الإجمالي. اسأل البنك عن أي ضرائب أو رسوم تنطبق على حالتك.</p>
+<div class="ad" data-ad-slot="2"><small>إعلان</small><!-- Adsterra ad code goes here after account approval (slot: 2) --></div></main>
+<footer>حاسبة عائد شهادات الادخار في مصر. تقديرات للتوضيح.<br><a href="about.html">عن الموقع</a> · <a href="privacy.html">سياسة الخصوصية</a> · <a href="contact.html">تواصل معنا</a></footer>
+<script>
+const $=id=>document.getElementById(id);const f=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});
+$('pre').onchange=()=>{if($('pre').value!=='custom')$('rate').value=$('pre').value};
+$('go').onclick=()=>{const a=+$('amt').value||0,r=(+$('rate').value||0)/100,y=+$('yrs').value||0;const yr=a*r;
+$('out').innerHTML=`<div><span>العائد السنوي</span><b>${f(yr)} ج.م</b></div><div><span>العائد الشهري</span><b>${f(yr/12)} ج.م</b></div><div><span>العائد الربع سنوي</span><b>${f(yr/4)} ج.م</b></div><div><span>إجمالي العائد على ${y} سنة</span><b>${f(yr*y)} ج.م</b></div><div><span>المبلغ + العائد في النهاية</span><b>${f(a+yr*y)} ج.م</b></div>`};
+$('go').click();</script></body></html>
