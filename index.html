@@ -40,6 +40,7 @@ var T={
   qt:      EN?'Quarterly yield':'العائد الربع سنوي',
   total:   EN?'Total yield over':'إجمالي العائد على',
   yrs:     EN?'years':'سنة',
+  yrsPl:   EN?'years':'سنوات',
   end:     EN?'Amount plus yield at maturity':'المبلغ + العائد في النهاية',
   egp:     EN?'EGP':'ج.م',
   y1:      EN?'Year one':'السنة الأولى',
@@ -110,7 +111,7 @@ $('go').onclick=()=>{
       rows+='<div><span>'+label+' — '+f(r*100)+'%</span><b>'+f(v)+' '+T.egp+'</b></div>';
     }
     out.innerHTML='<div><span>'+T.sysGrad+'</span><b>'+f(total/y)+' '+T.egp+' '+(EN?'average per year':'متوسط في السنة')+'</b></div>'+rows+
-      '<div><span>'+T.total+' '+y+' '+T.yrs+'</span><b>'+f(total)+' '+T.egp+'</b></div>'+
+      '<div><span>'+T.total+' '+y+' '+((!EN&&y>=3&&y<=10)?T.yrsPl:T.yrs)+'</span><b>'+f(total)+' '+T.egp+'</b></div>'+
       '<div><span>'+T.end+'</span><b>'+f(a+total)+' '+T.egp+'</b></div>'+
       '<div><span style="opacity:.75">'+T.gradNote+'</span></div>';
     return;
@@ -119,7 +120,7 @@ $('go').onclick=()=>{
   out.innerHTML='<div><span>'+T.yr+'</span><b>'+f(yr)+' '+T.egp+'</b></div>'+
     '<div><span>'+T.mo+'</span><b>'+f(yr/12)+' '+T.egp+'</b></div>'+
     '<div><span>'+T.qt+'</span><b>'+f(yr/4)+' '+T.egp+'</b></div>'+
-    '<div><span>'+T.total+' '+y+' '+T.yrs+'</span><b>'+f(yr*y)+' '+T.egp+'</b></div>'+
+    '<div><span>'+T.total+' '+y+' '+((!EN&&y>=3&&y<=10)?T.yrsPl:T.yrs)+'</span><b>'+f(yr*y)+' '+T.egp+'</b></div>'+
     '<div><span>'+T.end+'</span><b>'+f(a+yr*y)+' '+T.egp+'</b></div>';
 };
 if(EN){swap();var o=document.querySelectorAll('#pre option');for(var i=0;i<o.length&&i<OPT_EN.length;i++)o[i].textContent=OPT_EN[i];}
