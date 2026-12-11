@@ -1,37 +1,30 @@
 <!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <script>/* اللغة من الرابط: ?lang=en — بتتحدد قبل أي رندر */(function(){var l=null;try{l=new URLSearchParams(location.search).get('lang')}catch(e){}var e=l==='en';document.documentElement.lang=e?'en':'ar';document.documentElement.dir=e?'ltr':'rtl';})();</script>
-<title>حصيلة — حاسبة عائد شهادات الادخار في مصر 2026</title><meta name="description" content="احسب عائد شهادات البنك الأهلي المصري الشهري والسنوي على أي مبلغ.">
-<link rel="icon" href="brand/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png"><link rel="apple-touch-icon" href="brand/apple-touch-icon.png"><link rel="stylesheet" href="style.css"><link rel="canonical" href="https://qalabi.github.io/savings-yield/"><meta property="og:title" content="حصيلة — حاسبة عائد شهادات الادخار في مصر 2026"><meta property="og:description" content="احسب عائد شهادات البنك الأهلي المصري الشهري والسنوي على أي مبلغ."><meta property="og:url" content="https://qalabi.github.io/savings-yield/"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="حصيلة"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حصيلة", "url": "https://qalabi.github.io/savings-yield/", "inLanguage": "ar", "description": "احسب عائد شهادات البنك الأهلي المصري الشهري والسنوي على أي مبلغ.", "applicationCategory": "WebApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<title>حصيلة — حاسبة عائد الادخار</title><meta name="description" content="احسب العائد الشهري والسنوي وفي نهاية المدة على أي مبلغ وبأي نسبة، بأي عملة.">
+<link rel="icon" href="brand/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png"><link rel="apple-touch-icon" href="brand/apple-touch-icon.png"><link rel="stylesheet" href="style.css"><link rel="canonical" href="https://qalabi.github.io/savings-yield/"><meta property="og:title" content="حصيلة — حاسبة عائد الادخار"><meta property="og:description" content="احسب العائد الشهري والسنوي وفي نهاية المدة على أي مبلغ وبأي نسبة، بأي عملة."><meta property="og:url" content="https://qalabi.github.io/savings-yield/"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="حصيلة"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حصيلة", "url": "https://qalabi.github.io/savings-yield/", "inLanguage": "ar", "description": "احسب العائد الشهري والسنوي وفي نهاية المدة على أي مبلغ وبأي نسبة، بأي عملة.", "applicationCategory": "WebApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head><body>
 <header><div class="bar"><a class="brand" href="index.html"><img src="brand/mark-96.png" alt="" width="22" height="22">حصيلة</a><nav><a href="index.html">حاسبة العائد</a><a href="about.html">عن الموقع</a><a href="privacy.html">الخصوصية</a><a href="?lang=en" class="langsw">EN</a></nav></div></header>
-<main><h1>حاسبة عائد شهادات الادخار في مصر</h1>
-<p>اعرف كام هتاخد شهريًا وسنويًا وفي نهاية المدة على أي مبلغ تستثمره في شهادة ادخار بالجنيه المصري.</p>
+<main><h1>حاسبة عائد الادخار</h1>
+<p>اكتب المبلغ ونسبة العائد والمدة، وتعرف كام هتاخد شهريًا وربع سنويًا وسنويًا، وفي نهاية المدة.</p>
 <div class="card">
-<label for="pre">نوع الشهادة (أسعار البنك الأهلي المصري، نوفمبر 2026)</label>
-<select id="pre"><option value="18.75">البلاتينية ثابتة العائد، صرف شهري: 18.75%</option><option value="18.85">البلاتينية ثابتة العائد، صرف ربع سنوي: 18.85%</option><option value="20.5">البلاتينية متغيرة العائد، صرف شهري: 20.5% (يتغير)</option><option value="grad:22,17.5,13">البلاتينية متدرجة سنوية: 22% ثم 17.5% ثم 13%</option><option value="grad:21,16.25,12">البلاتينية متدرجة شهرية: 21% ثم 16.25% ثم 12%</option><option value="custom">سعر آخر أدخله بنفسي</option></select>
+<label for="cur">العملة</label>
+<select id="cur"><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option><option value="EGP">EGP</option><option value="SAR">SAR</option><option value="AED">AED</option></select>
 <label for="rate">سعر العائد السنوي (%)</label><input id="rate" type="number" step="0.01" value="18.75">
-<label for="amt">المبلغ (جنيه)</label><input id="amt" type="number" min="0" value="100000">
+<label for="amt">المبلغ</label><input id="amt" type="number" min="0" value="100000">
 <label for="yrs">مدة الشهادة (سنوات)</label><input id="yrs" type="number" min="1" max="10" value="3">
 <button id="go" type="button">احسب</button>
 <div class="res" id="out" aria-live="polite"></div></div>
 <div class="ad" data-ad-slot="1"><small>إعلان</small><!-- Adsterra ad code goes here after account approval (slot: 1) --></div>
 <h2>إزاي بنحسب العائد؟</h2>
 <p>في الشهادات ثابتة العائد: العائد السنوي = المبلغ × السعر ÷ 100. العائد الشهري = العائد السنوي ÷ 12، والربع سنوي = العائد السنوي ÷ 4. المبلغ الأصلي بيرجع لك في نهاية المدة ولا بيتأثر بالعائد المصروف.</p>
-<p>في الشهادات متدرجة العائد: كل سنة ليها سعر مختلف، فالعائد السنوي = المبلغ × سعر السنة ÷ 100، وإجمالي العائد = مجموع عوائد السنين. الأسعار دي من الجدول اللي تحت، والحاسبة بتستخدمها زي ما هي.</p>
-<p>مثال: 100,000 جنيه بسعر 18.75% = 18,750 جنيه في السنة، يعني 1,562.5 جنيه في الشهر. على 3 سنوات = 56,250 جنيه عائد.</p>
-<h2>أسعار الشهادات الحالية</h2>
-<table><tr><th>الشهادة</th><th>العائد</th></tr>
-<tr><td>البلاتينية ثابتة، 3 سنوات</td><td>18.75% شهري / 18.85% ربع سنوي (من 8 نوفمبر 2026)</td></tr>
-<tr><td>البلاتينية متدرجة سنوية</td><td>22% ثم 17.5% ثم 13% (سنة أولى، تانية، تالتة)</td></tr>
-<tr><td>البلاتينية متدرجة شهرية</td><td>21% ثم 16.25% ثم 12%</td></tr>
-<tr><td>البلاتينية متغيرة</td><td>20.5% حاليًا، بتتغير مع أسعار الفائدة</td></tr></table>
-<p class="note">آخر مراجعة: 30 نوفمبر 2026. المصدر: <a href="https://www.egypttelegraph.com/article/300375/%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-2026-%D9%83%D9%85-%D9%8A%D8%A8%D9%84%D8%BA">تليجراف مصر، 29 نوفمبر 2026</a>. الأسعار بتتغير، راجع موقع البنك الأهلي أو فرعك قبل الشراء. الاسترداد قبل المدة جائز بعد 6 شهور بخصومات حسب الجدول المعلن.</p>
+
+<p>مثال: 100,000 بسعر 18.75% = 18,750 في السنة، يعني 1,562.5 في الشهر، وعلى 3 سنوات = 56,250 عائد.</p>
+
 <h2>أسئلة شائعة</h2>
-<p><b>هل الشهادات ذات العائد المتدرج أحسن؟</b> بتدفع أكتر في أول سنة وأقل بعدها. قارن المتوسط على كل المدة، مش السنة الأولى بس.</p>
 <p><b>هل العائد عليه ضريبة؟</b> الحاسبة بتعرض العائد الإجمالي. اسأل البنك عن أي ضرائب أو رسوم تنطبق على حالتك.</p>
 <div class="ad" data-ad-slot="2"><small>إعلان</small><!-- Adsterra ad code goes here after account approval (slot: 2) --></div></main>
-<footer>حاسبة عائد شهادات الادخار في مصر. تقديرات للتوضيح.<br><a href="about.html">عن الموقع</a> · <a href="privacy.html">سياسة الخصوصية</a></footer>
+<footer>حاسبة عائد الادخار. تقديرات للتوضيح.<br><a href="about.html">عن الموقع</a> · <a href="privacy.html">سياسة الخصوصية</a></footer>
 <script>
 var EN=document.documentElement.lang==='en';
 var T={
@@ -54,16 +47,16 @@ var T={
   sysGrad: EN?'Graduated-rate certificate':'شهادة متدرجة العائد'
 };
 var D={
-  'حصيلة — حاسبة عائد شهادات الادخار في مصر 2026':'Haseela — Egyptian savings certificate yield calculator 2026',
+  'حصيلة — حاسبة عائد الادخار':'Haseela — Egyptian savings certificate yield calculator 2026',
   'حاسبة العائد':'Yield calculator','عن الموقع':'About','الخصوصية':'Privacy',
-  'حاسبة عائد شهادات الادخار في مصر':'Savings certificate yield calculator (Egypt)',
-  'اعرف كام هتاخد شهريًا وسنويًا وفي نهاية المدة على أي مبلغ تستثمره في شهادة ادخار بالجنيه المصري.':'See what you get monthly, yearly, and by maturity on any amount you put into a certificate in Egyptian pounds.',
+  'حاسبة عائد الادخار':'Savings certificate yield calculator (Egypt)',
+  'اكتب المبلغ ونسبة العائد والمدة، وتعرف كام هتاخد شهريًا وربع سنويًا وسنويًا، وفي نهاية المدة.':'See what you get monthly, yearly, and by maturity on any amount you put into a certificate in Egyptian pounds.',
   'نوع الشهادة (أسعار البنك الأهلي المصري، نوفمبر 2026)':'Certificate type (National Bank of Egypt rates, November 2026)',
-  'سعر العائد السنوي (%)':'Annual rate (%)','المبلغ (جنيه)':'Amount (EGP)','مدة الشهادة (سنوات)':'Certificate term (years)','احسب':'Calculate','إعلان':'Ad',
+  'سعر العائد السنوي (%)':'Annual rate (%)','المبلغ':'Amount (EGP)','مدة الشهادة (سنوات)':'Certificate term (years)','احسب':'Calculate','إعلان':'Ad',
   'إزاي بنحسب العائد؟':'How the yield is worked out',
   'في الشهادات ثابتة العائد: العائد السنوي = المبلغ × السعر ÷ 100. العائد الشهري = العائد السنوي ÷ 12، والربع سنوي = العائد السنوي ÷ 4. المبلغ الأصلي بيرجع لك في نهاية المدة ولا بيتأثر بالعائد المصروف.':'For fixed-rate certificates: yearly yield = amount × rate ÷ 100. Monthly yield = yearly ÷ 12, quarterly = yearly ÷ 4. The principal comes back to you at maturity and is not affected by the yield paid out.',
   'في الشهادات متدرجة العائد: كل سنة ليها سعر مختلف، فالعائد السنوي = المبلغ × سعر السنة ÷ 100، وإجمالي العائد = مجموع عوائد السنين. الأسعار دي من الجدول اللي تحت، والحاسبة بتستخدمها زي ما هي.':'For graduated-rate certificates each year has its own rate: yearly yield = amount × that year\'s rate ÷ 100, and the total is the sum of the years. The rates come from the table below and are used exactly as published.',
-  'مثال: 100,000 جنيه بسعر 18.75% = 18,750 جنيه في السنة، يعني 1,562.5 جنيه في الشهر. على 3 سنوات = 56,250 جنيه عائد.':'Example: 100,000 EGP at 18.75% = 18,750 EGP a year, which is 1,562.5 EGP a month. Over 3 years = 56,250 EGP of yield.',
+  'مثال: 100,000 بسعر 18.75% = 18,750 في السنة، يعني 1,562.5 في الشهر، وعلى 3 سنوات = 56,250 عائد.':'Example: 100,000 EGP at 18.75% = 18,750 EGP a year, which is 1,562.5 EGP a month. Over 3 years = 56,250 EGP of yield.',
   'أسعار الشهادات الحالية':'Current certificate rates','الشهادة':'Certificate','العائد':'Yield',
   'البلاتينية ثابتة، 3 سنوات':'Platinum fixed, 3 years','18.75% شهري / 18.85% ربع سنوي (من 8 نوفمبر 2026)':'18.75% monthly / 18.85% quarterly (from 8 November 2026)',
   'البلاتينية متدرجة سنوية':'Platinum graduated, yearly step','22% ثم 17.5% ثم 13% (سنة أولى، تانية، تالتة)':'22%, then 17.5%, then 13% (year one, two, three)',
@@ -73,11 +66,9 @@ var D={
   'تليجراف مصر، 29 نوفمبر 2026':'Egypt Telegraph, 29 November 2026',
   '. الأسعار بتتغير، راجع موقع البنك الأهلي أو فرعك قبل الشراء. الاسترداد قبل المدة جائز بعد 6 شهور بخصومات حسب الجدول المعلن.':'. Rates change; check the National Bank of Egypt site or your branch before buying. Early redemption is allowed after 6 months with the published deductions.',
   'أسئلة شائعة':'Common questions',
-  'هل الشهادات ذات العائد المتدرج أحسن؟':'Are graduated-rate certificates better?',
-  'بتدفع أكتر في أول سنة وأقل بعدها. قارن المتوسط على كل المدة، مش السنة الأولى بس.':'They pay more in the first year and less after. Compare the average across the whole term, not just year one.',
   'هل العائد عليه ضريبة؟':'Is the yield taxed?',
   'الحاسبة بتعرض العائد الإجمالي. اسأل البنك عن أي ضرائب أو رسوم تنطبق على حالتك.':'The calculator shows the gross yield. Ask the bank about any tax or fees that apply to you.',
-  'حاسبة عائد شهادات الادخار في مصر. تقديرات للتوضيح.':'Egyptian savings certificate yield calculator. Estimates for illustration.',
+  'حاسبة عائد الادخار. تقديرات للتوضيح.':'Egyptian savings certificate yield calculator. Estimates for illustration.',
   'سياسة الخصوصية':'Privacy policy'
 };
 function swap(){
@@ -98,30 +89,17 @@ var OPT_EN=[
   'Platinum graduated, monthly step: 21%, then 16.25%, then 12%',
   'Another rate I enter myself'
 ];
+var CUR='USD';
 const $=id=>document.getElementById(id);const f=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});
-$('pre').onchange=()=>{var v=$('pre').value;if(v.indexOf('grad:')!==0&&v!=='custom')$('rate').value=v};
-function gradRates(){return $('pre').value.slice(5).split(',').map(Number)}
+$('cur').onchange=()=>{CUR=$('cur').value;$('go').click();};
 $('go').onclick=()=>{
   var a=+$('amt').value||0, y=Math.max(1,+$('yrs').value||0), out=$('out');
-  if($('pre').value.indexOf('grad:')===0){
-    var rs=gradRates(), rows='', total=0;
-    for(var i=0;i<y;i++){
-      var r=(rs[i]!==undefined?rs[i]:rs[rs.length-1])/100, v=a*r; total+=v;
-      var label=(i===0?T.y1:(i===1?T.y2:(i===2?T.y3:T.yN+' '+(i+1))));
-      rows+='<div><span>'+label+' — '+f(r*100)+'%</span><b>'+f(v)+' '+T.egp+'</b></div>';
-    }
-    out.innerHTML='<div><span>'+T.sysGrad+'</span><b>'+f(total/y)+' '+T.egp+' '+(EN?'average per year':'متوسط في السنة')+'</b></div>'+rows+
-      '<div><span>'+T.total+' '+y+' '+((!EN&&y>=3&&y<=10)?T.yrsPl:T.yrs)+'</span><b>'+f(total)+' '+T.egp+'</b></div>'+
-      '<div><span>'+T.end+'</span><b>'+f(a+total)+' '+T.egp+'</b></div>'+
-      '<div><span style="opacity:.75">'+T.gradNote+'</span></div>';
-    return;
-  }
   var r=(+$('rate').value||0)/100, yr=a*r;
-  out.innerHTML='<div><span>'+T.yr+'</span><b>'+f(yr)+' '+T.egp+'</b></div>'+
-    '<div><span>'+T.mo+'</span><b>'+f(yr/12)+' '+T.egp+'</b></div>'+
-    '<div><span>'+T.qt+'</span><b>'+f(yr/4)+' '+T.egp+'</b></div>'+
-    '<div><span>'+T.total+' '+y+' '+((!EN&&y>=3&&y<=10)?T.yrsPl:T.yrs)+'</span><b>'+f(yr*y)+' '+T.egp+'</b></div>'+
-    '<div><span>'+T.end+'</span><b>'+f(a+yr*y)+' '+T.egp+'</b></div>';
+  out.innerHTML='<div><span>'+T.yr+'</span><b>'+f(yr)+' '+CUR+'</b></div>'+
+    '<div><span>'+T.mo+'</span><b>'+f(yr/12)+' '+CUR+'</b></div>'+
+    '<div><span>'+T.qt+'</span><b>'+f(yr/4)+' '+CUR+'</b></div>'+
+    '<div><span>'+T.total+' '+y+' '+((!EN&&y>=3&&y<=10)?T.yrsPl:T.yrs)+'</span><b>'+f(yr*y)+' '+CUR+'</b></div>'+
+    '<div><span>'+T.end+'</span><b>'+f(a+yr*y)+' '+CUR+'</b></div>';
 };
-if(EN){swap();var o=document.querySelectorAll('#pre option');for(var i=0;i<o.length&&i<OPT_EN.length;i++)o[i].textContent=OPT_EN[i];}
+if(EN)swap();
 $('go').click();</script></body></html>
